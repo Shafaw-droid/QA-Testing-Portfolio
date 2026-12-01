@@ -116,4 +116,57 @@ SHOPPING CART
 | Preconditions | User is logged in and viewing the Products page |
 | Test Data | Product: Sauce Labs Fleece Jacket |
 | Test Steps | 1. Locate Sauce Labs Fleece Jacket on the Products page.<br>2. Note its name, description and price.<br>3. Click Add to cart.<br>4. Click the shopping cart icon.<br>5. Check the product name, description, price and quantity displayed in the cart. |
-| Expected Result | Sauce Labs Fleece Jacket appears in the cart with the same name, description and price shown on the Products page. Its quantity is 1. |
+| Expected Result | Sauce Labs Fleece Jacket appears in the cart with the same name, description and price shown on the Products page. Its quantity is 1.|
+
+
+CHECKOUT
+
+Successful Checkout.
+
+| Field | Details |
+|---|---|
+| Test Case ID | TC_CHECKOUT_001 |
+| Linked Scenario | TS_CHECKOUT_001 |
+| Title | Verify that a user can complete checkout successfully with valid customer information |
+| Preconditions | SauceDemo is accessible.<br>User is logged in and viewing the Products page.<br>Sauce Labs Fleece Jacket and Sauce Labs Backpack have been added to an otherwise empty cart. |
+| Test Data | Products: Sauce Labs Fleece Jacket and Sauce Labs Backpack.<br>First Name: Ikure<br>Last Name: Jusme<br>Postal Code: BS1 5AH |
+| Test Steps | 1. Click the shopping cart icon.<br>2. Verify product names, quantities and prices.<br>3. Click Checkout.<br>4. Enter the first name, last name and postal code.<br>5. Click Continue.<br>6. Verify the order details, subtotal, tax and total on the Checkout Overview page.<br>7. Click Finish. |
+| Expected Result | The Checkout Complete page is displayed with the confirmation message Thank you for your order!. The shopping cart is empty. |
+
+
+Missing Customer Information
+
+| Field | Details |
+|---|---|
+| Test Case ID | TC_CHECKOUT_002 |
+| Linked Scenario | TS_CHECKOUT_002 |
+| Title | Verify that checkout displays a validation error when Postal Code is missing |
+| Preconditions | SauceDemo is accessible.<br>User is logged in and viewing the Products page.<br>Sauce Labs Fleece Jacket and Sauce Labs Backpack have been added to an otherwise empty cart. |
+| Test Data | Products: Sauce Labs Fleece Jacket and Sauce Labs Backpack.<br>First Name: Ikure<br>Last Name: Jusme<br>Postal Code: Leave empty |
+| Test Steps | 1. Click the shopping cart icon.<br>2. Click Checkout.<br>3. Enter the first name.<br>4. Enter the last name.<br>5. Leave the Postal Code field empty.<br>6. Click Continue. |
+| Expected Result | The user remains on the Checkout Information page. The error message Error: Postal Code is required is displayed. The user cannot proceed to the Checkout Overview page. |
+
+
+
+
+Cancel Checkout
+
+| Field | Details |
+|---|---|
+| Test Case ID | TC_CHECKOUT_003 |
+| Linked Scenario | TS_CHECKOUT_003 |
+| Title | Verify that a user can cancel the checkout process without completing the order |
+| Preconditions | SauceDemo is accessible.<br>User is logged in and viewing the Products page.<br>Two specified products have been added to an otherwise empty cart. |
+| Test Data | Products: Sauce Labs Fleece Jacket and Sauce Labs Backpack.<br>First Name: Ikure<br>Last Name: Jusme<br>Postal Code: U11 0WE |
+| Test Steps | 1. Click the shopping cart icon.<br>2. Verify product names, prices and quantities.<br>3. Click Checkout.<br>4. Enter valid customer information.<br>5. Click Continue.<br>6. Click Cancel on the Checkout Overview page.<br>7. Verify that the Products page is displayed.<br>8. Open the shopping cart and verify its contents. |
+| Expected Result | The user is redirected to the Products page. No order confirmation is displayed. Both products remain in the cart, with a quantity of 1 each, and the cart badge displays 2. |
+
+
+
+
+
+
+
+
+
+
