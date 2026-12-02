@@ -163,9 +163,17 @@ Cancel Checkout
 
 
 
+Cancel Checkout
 
-
-
+| Field | Details |
+|---|---|
+| Test Case ID | TC_CHECKOUT_004 |
+| Linked Scenario | TS_CHECKOUT_004 |
+| Title | Verify that a validation error is displayed when the First Name field is left empty during checkout |
+| Preconditions | 1. SauceDemo is accessible.<br>2. User is logged in and viewing the Products page.<br>3. Both specified products have been added to an otherwise empty cart. |
+| Test Data | Products: Sauce Labs Fleece Jacket and Sauce Labs Backpack.<br>First Name: Empty<br>Last Name: Jusme<br>Postal Code: U11 0WE |
+| Test Steps | 1. Click the shopping cart icon.<br>2. Verify the product details.<br>3. Click Checkout.<br>4. Leave the First Name field empty.<br>5. Enter a valid Last Name and Postal Code.<br>6. Click Continue. |
+| Expected Result | The user remains on the Checkout Information page. The application displays Error: First Name is required and prevents progression to the Checkout Overview page. |
 
 
 
