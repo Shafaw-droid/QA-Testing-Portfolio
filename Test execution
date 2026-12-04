@@ -1,0 +1,42 @@
+LOGIN FUNCTIONALITY EXECUTION
+TC_LOGIN_001 — Login with valid credentials.
+Linked scenario: TS_LOGIN_002
+
+| Field | Details |
+|---|---|
+| Test Case ID | TC_LOGIN_001 |
+| Execution Date | 02/12/2026 |
+| Test Environment | macOS, Google Chrome |
+| Expected Result | User successfully logs in and is redirected to the Products page. |
+| Actual Result | User successfully logged in and was redirected to the Products page. |
+| Status | Pass |
+| Defect ID | N/A |
+| Comments | No defects detected during this test execution. |
+
+TC_LOGIN_002 — Login with Incorrect Password
+Linked scenario: TS_LOGIN_002
+
+| Field | Details |
+|---|---|
+| Test Case ID | TC_LOGIN_002 |
+| Execution Date | 02/12/2026 |
+| Test Environment | macOS, Google Chrome |
+| Expected Result | Login is rejected, an appropriate error message is displayed, and the user remains unauthenticated. |
+| Actual Result | Login was rejected, an error message was displayed, and the user remained unauthenticated. |
+| Status | Pass |
+| Defect ID | N/A |
+| Comments | No defects detected during this test execution. |
+
+
+TC_LOGIN_002 — Login with Invalid Username
+
+| Field | Details |
+|---|---|
+| Test Case ID | TC_LOGIN_003 |
+| Execution Date | 02/12/2026 |
+| Test Environment | macOS, Google Chrome |
+| Expected Result | Login is rejected, an appropriate error message is displayed, and the user remains unauthenticated. |
+| Actual Result | Login was rejected. The error message "Epic sadface: Username and Password do not match user in this service" was displayed, and the user remained unauthenticated. |
+| Status | Pass |
+| Defect ID | N/A |
+| Comments | No defects detected during this test execution |
