@@ -40,3 +40,46 @@ TC_LOGIN_002 — Login with Invalid Username
 | Status | Pass |
 | Defect ID | N/A |
 | Comments | No defects detected during this test execution |
+
+CHECKOUT EXECUSION
+Successful Checkout
+Linked scenario: TS_CHECKOUT_001
+
+| Field | Details |
+|---|---|
+| Test Case ID | TC_CHECKOUT_001 |
+| Execution Date | 07/12/2026 |
+| Test Environment | macOS, Google Chrome |
+| Expected Result | The Checkout Complete page is displayed with the confirmation message 'Thank you for your order!'. The shopping cart is empty. |
+| Actual Result | The product subtotal was $79.99, and the total including tax was $86.38. The Checkout Complete page was displayed with the confirmation message 'Thank you for your order!'. The shopping cart was empty after checkout. |
+| Status | Pass |
+| Defect ID | N/A |
+| Comments | No defects detected during test execution. |
+
+Checkout with Missing Required Information
+
+| Field | Details |
+|---|---|
+| Test Case ID | TC_CHECKOUT_002 |
+| Execution Date | 07/12/2026 |
+| Test Environment | macOS, Google Chrome |
+| Expected Result | The application displays 'Error: First Name is required'. The user remains on the Checkout Information page and cannot proceed to the Checkout Overview page. |
+| Actual Result | The application displayed 'Error: First Name is required'. The user remained on the Checkout Information page and could not proceed to the Checkout Overview page. |
+| Status | Pass |
+| Defect ID | N/A |
+| Comments | No defects detected during test execution. |
+
+Cancel Checkout
+
+| Field | Details |
+|---|---|
+| Test Case ID | TC_CHECKOUT_003 |
+| Execution Date | 07/12/2026 |
+| Test Environment | macOS, Google Chrome |
+| Expected Result | The user is redirected to the Products page after cancelling checkout. No order confirmation is displayed. Both products remain in the shopping cart with a quantity of 1 each, and the cart badge displays 2. |
+| Actual Result | The user was redirected to the Products page after cancelling checkout. No order confirmation was displayed. Both products, Sauce Labs Fleece Jacket and Sauce Labs Backpack, remained in the shopping cart with a quantity of 1 each. The cart badge displayed 2. |
+| Status | Pass |
+| Defect ID | N/A |
+| Comments | No defects detected during test execution. |
+
+
