@@ -21,3 +21,8 @@ BUG_001
 | Related Test Case | TC_PRODUCT_001 (related functional area; defect discovered through exploratory testing) |
 | Evidence | Screenshot 2026-12-08 at 10.14.01.png |
 
+BUG_001_incorrect_product_images.png
+
+<img width="1104" height="785" alt="incorrect product images" src="https://github.com/user-attachments/assets/cc7daf98-de2a-4bda-b00b-86f0efe07c00" />
+
+
