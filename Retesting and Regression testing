@@ -1,0 +1,246 @@
+
+
+
+RT_001 — Retest Incorrect Product Images
+
+| Field | Details |
+|---|---|
+| Retest Case ID | RT_001 |
+| Related Defect ID | BUG_001 |
+| Retest Objective | Verify that the fix for BUG_001 ensures each product displays an image corresponding to its name and description. |
+| Test Environment | macOS, Google Chrome |
+| Test Account | problem_user |
+| Preconditions | A fixed application build containing the fix for BUG_001 is available. The website is accessible, valid test credentials are available, and the user is logged out. |
+| Test Steps | 1. Navigate to https://www.saucedemo.com/. <br> 2. Enter username: problem_user. <br> 3. Enter password: secret_sauce. <br> 4. Click Login. <br> 5. Inspect the names, images and descriptions of all six products on the Products page. <br> 6. Verify that each image corresponds to its product name and description. |
+| Expected Result | All six products display their correct corresponding images, matching their names and descriptions. |
+| Actual Result | N/A |
+| Execution Status | Not Run |
+| Defect Status | New |
+| Comments | Retesting has not been executed because no fixed application build has been made available for this project. |
+
+
+Regression Test Selection — BUG_001
+
+| Test Case ID | Objective | Reason for Selection | Regression Priority |
+|---|---|---|---|
+| TC_LOGIN_001 | Valid login | Verify access to the Products page. | Medium |
+| TC_PRODUCT_001 | Product information | Verify product names, descriptions and prices remain correct. | High |
+| TC_PRODUCT_002 | Price sorting | Verify price-based product ordering remains functional. | High |
+| TC_PRODUCT_003 | Name sorting | Verify alphabetical product ordering remains functional. | High |
+| TC_CART_001 | Add product | Verify products can still be added to the cart. | High |
+| TC_CART_002 | Remove product | Verify cart removal functionality remains unaffected. | Medium |
+| TC_CART_004 | View cart contents | Verify product data remains consistent across pages. | High |
+| TC_CHECKOUT_001 | Successful checkout | Verify the core purchasing journey remains functional. | High |
+| TC_CHECKOUT_003 | Cancel checkout | Verify cancellation and cart retention remain functional. | Medium |
+
+
+REG_001 — Product Information
+
+| Field | Details |
+|---|---|
+| Regression Run ID | REG_001 |
+| Test Case ID | TC_PRODUCT_001 |
+| Related Defect ID | BUG_001 |
+| Execution Date | 10/12/2026 |
+| Test Environment | macOS, Google Chrome |
+| Test Account | standard_user |
+| Execution Type | Baseline regression practice |
+| Expected Result | All six products display their names, descriptions and prices. |
+| Actual Result | All six products displayed their names, descriptions and prices. |
+| Status | Pass |
+| New Defects Identified | N/A |
+| Comments | No fixed application build was available. The standard_user account was used for baseline verification. No new defects were detected during this execution. |
+
+
+REG_002 — Price Sorting
+
+| Field | Details |
+|---|---|
+| Regression Run ID | REG_002 |
+| Test Case ID | TC_PRODUCT_002 |
+| Related Defect ID | BUG_001, BUG_002 |
+| Execution Date | 10/12/2026 |
+| Test Environment | macOS, Google Chrome |
+| Test Account | standard_user |
+| Execution Type | Baseline regression practice |
+| Expected Result | All six products are sorted in ascending price order when Price (low to high) is selected and descending price order when Price (high to low) is selected. |
+| Actual Result | All six products were correctly sorted. <br> Ascending: $7.99, $9.99, $15.99, $15.99, $29.99, $49.99. <br> Descending: $49.99, $29.99, $15.99, $15.99, $9.99, $7.99. |
+| Status | Pass |
+| New Defects Identified | None |
+| Comments | No fixed application build was available. The standard_user account was used for baseline verification. Both price sequences matched the original execution results. No new defects were detected during this execution. Dropdown selection retention was not explicitly documented. |
+
+
+REG_003 — Name Sorting
+
+| Field | Details |
+|---|---|
+| Regression Run ID | REG_003 |
+| Test Case ID | TC_PRODUCT_003 |
+| Related Defect ID | BUG_001, BUG_002 |
+| Execution Date | 10/12/2026 |
+| Test Environment | macOS, Google Chrome |
+| Test Account | standard_user |
+| Execution Type | Baseline regression practice |
+| Expected Result | All six products are sorted alphabetically in ascending and descending order according to the selected sorting option. The dropdown retains the selected option. |
+| Actual Result | A–Z: Sauce Labs Backpack, Sauce Labs Bike Light, Sauce Labs Bolt T-Shirt, Sauce Labs Fleece Jacket, Sauce Labs Onesie, Test.allTheThings() T-Shirt (Red). <br> Z–A: Test.allTheThings() T-Shirt (Red), Sauce Labs Onesie, Sauce Labs Fleece Jacket, Sauce Labs Bolt T-Shirt, Sauce Labs Bike Light, Sauce Labs Backpack. <br> The dropdown retained both selected sorting options. |
+| Status | Pass |
+| New Defects Identified | None |
+| Comments | No fixed application build was available. The standard_user account was used for baseline verification. Both alphabetical product sequences were consistent with the original sorting results. The dropdown retained each selected option. No new defects were detected during this execution. |
+
+
+REG_004 — Valid Login
+
+| Field | Details |
+|---|---|
+| Regression Run ID | REG_004 |
+| Test Case ID | TC_LOGIN_001 |
+| Related Defect ID | BUG_001 |
+| Execution Date | 10/12/2026 |
+| Test Environment | macOS, Google Chrome |
+| Test Account | standard_user |
+| Execution Type | Baseline regression practice |
+| Expected Result | The user is successfully authenticated and redirected to the Products page. |
+| Actual Result | The user was successfully authenticated and redirected to the Products page. |
+| Status | Pass |
+| New Defects Identified | None |
+| Comments | No fixed application build was available. The standard_user account was used for baseline verification. The login behaviour matched the original TC_LOGIN_001 execution result. No new defects were detected during this execution. |
+
+REG_005 — Add Product to Cart
+
+| Field | Details |
+|---|---|
+| Regression Run ID | REG_005 |
+| Test Case ID | TC_CART_001 |
+| Related Defect ID | BUG_001 |
+| Execution Date | 11/12/2026 |
+| Test Environment | macOS, Google Chrome |
+| Test Account | standard_user |
+| Execution Type | Baseline regression practice |
+| Test Data | Sauce Labs Backpack |
+| Expected Result | The Sauce Labs Backpack is successfully added to the shopping cart. The cart badge displays 1, and the product is displayed in the cart with a quantity of 1. |
+| Actual Result | The Sauce Labs Backpack was successfully added to the shopping cart. The cart badge displayed 1, and the product was displayed in the cart with a quantity of 1. |
+| Status | Pass |
+| New Defects Identified | None |
+| Comments | No fixed application build was available. The standard_user account was used for baseline verification. The reported results matched the original TC_CART_001 execution. No new defects were detected during this execution. The initial empty cart condition was not explicitly documented. |
+
+
+ REG_006 — Remove Product from Cart
+
+| Field | Details |
+|---|---|
+| Regression Run ID | REG_006 |
+| Test Case ID | TC_CART_002 |
+| Related Defect ID | BUG_001 |
+| Execution Date | 11/12/2026 |
+| Test Environment | macOS, Google Chrome |
+| Test Account | standard_user |
+| Execution Type | Baseline regression practice |
+| Test Data | Sauce Labs Fleece Jacket |
+| Expected Result | The Sauce Labs Fleece Jacket is successfully removed from the shopping cart. The cart is empty, and the cart badge no longer displays a count. |
+| Actual Result | The shopping cart was initially empty. After adding the Sauce Labs Fleece Jacket, the product was displayed in the cart with a quantity of 1, and the cart badge displayed 1. After clicking Remove, the Sauce Labs Fleece Jacket was successfully removed, the shopping cart was empty, and the cart badge no longer displayed a count. |
+| Status | Pass |
+| New Defects Identified | None |
+| Comments | No fixed application build was available. The standard_user account was used for baseline verification. The initial cart contents were not explicitly documented. The reported results matched the original TC_CART_002 execution. No new defects were detected during this execution. |
+
+REG_007 — View Cart Contents
+
+| Field | Details |
+|---|---|
+| Regression Run ID | REG_007 |
+| Test Case ID | TC_CART_004 |
+| Related Defect ID | BUG_001 |
+| Execution Date | 11/12/2026 |
+| Test Environment | macOS, Google Chrome |
+| Test Account | standard_user |
+| Execution Type | Baseline regression practice |
+| Test Data | Sauce Labs Fleece Jacket |
+| Expected Result | The product name, description and price displayed in the shopping cart match those displayed on the Products page. The product quantity is 1. |
+| Actual Result | The shopping cart was initially empty. The Sauce Labs Fleece Jacket, priced at $49.99, was added to the cart. The product description was: "It's not every day that you come across a midweight quarter-zip fleece jacket capable of handling everything from a relaxing day outdoors to a busy day at the office." The product was displayed in the cart with a quantity of 1, and the cart badge displayed 1. The product name, description and price matched those displayed on the Products page. |
+| Status | Pass |
+| New Defects Identified | None |
+| Comments | No fixed application build was available. The standard_user account was used for baseline verification. The reported results matched the original TC_CART_004 execution. No new defects were detected during this execution. |
+
+
+REG_008 — Successful Checkout
+
+| Field | Details |
+|---|---|
+| Regression Run ID | REG_008 |
+| Test Case ID | TC_CHECKOUT_001 |
+| Related Defect ID | BUG_001 |
+| Execution Date | 11/12/2026 |
+| Test Environment | macOS, Google Chrome |
+| Test Account | standard_user |
+| Execution Type | Baseline regression practice |
+| Test Data | Sauce Labs Fleece Jacket, Sauce Labs Backpack, Ikure Jusme, BS1 5AH |
+| Expected Result | The user successfully completes checkout. The order overview displays the correct products, quantities and calculated totals. An order confirmation message is displayed, and the shopping cart is empty after checkout. |
+| Actual Result | The user successfully completed checkout and received the confirmation message: 'Thank you for your order!'. The shopping cart was empty after checkout. Subsequent verification of the Checkout Overview confirmed the Sauce Labs Fleece Jacket ($49.99) and Sauce Labs Backpack ($29.99), each with a quantity of 1. The displayed subtotal was $79.98, tax was $6.40, and the final total was $86.38. The displayed amounts were arithmetically consistent. |
+| Status | Pass |
+| New Defects Identified | None confirmed |
+| Evidence | Checkout Overview screenshot captured on 11/12/2026. |
+| Comments | No fixed application build was available. The standard_user account was used for baseline verification. The final total matched the original TC_CHECKOUT_001 execution. No defect detected during test execution. |
+
+
+REG_009 — Cancel Checkout
+
+| Field | Details |
+|---|---|
+| Regression Run ID | REG_009 |
+| Test Case ID | TC_CHECKOUT_003 |
+| Related Defect ID | BUG_001 |
+| Execution Date | 11/12/2026 |
+| Test Environment | macOS, Google Chrome |
+| Test Account | standard_user |
+| Execution Type | Baseline regression practice |
+| Test Data | Sauce Labs Fleece Jacket, Sauce Labs Backpack, Ikure Jusme, U11 0WE |
+| Expected Result | Cancelling checkout from the Checkout Overview page redirects the user to the Products page. No order confirmation message is displayed. Both products remain in the shopping cart with their original quantities, and the cart badge displays 2. |
+| Actual Result | The shopping cart was initially emptied. The Sauce Labs Fleece Jacket and Sauce Labs Backpack were added to the cart, and the cart badge displayed 2 before cancellation. Cancelling checkout from the Checkout Overview page redirected the user to the Products page. No order confirmation message was displayed. Both products remained in the shopping cart, each with its original quantity of 1, and the cart badge continued to display 2. |
+| Status | Pass |
+| New Defects Identified | None |
+| Comments | No fixed application build was available. The standard_user account was used for baseline verification. The cancellation behaviour and retained shopping cart contents matched the original TC_CHECKOUT_003 execution. No new defects were detected during this execution. |
+
+
+
+RT_002 — Retest Product Sorting Failure
+
+| Field | Details |
+|---|---|
+| Retest Case ID | RT_002 |
+| Related Defect ID | BUG_002 |
+| Retest Objective | Verify that the fix for BUG_002 enables all three affected sorting options to function correctly and that the sorting dropdown retains each selected option. |
+| Test Environment | macOS, Google Chrome |
+| Test Account | problem_user |
+| Preconditions | A fixed application build containing the fix for BUG_002 is available. The website is accessible, valid test credentials are available, and the user is logged out. |
+| Test Steps | 1. Navigate to https://www.saucedemo.com/. <br> 2. Enter username: problem_user. <br> 3. Enter password: secret_sauce. <br> 4. Click Login. <br> 5. Locate the sorting dropdown on the Products page. <br> 6. Select Name (Z to A). Verify the selected dropdown value and the arrangement of all six products. <br> 7. Select Price (low to high). Verify the selected dropdown value and the product price sequence. <br> 8. Select Price (high to low). Verify the selected dropdown value and the product price sequence. |
+| Expected Result | Name (Z to A): All six products are sorted in reverse alphabetical order. <br> Price (low to high): $7.99, $9.99, $15.99, $15.99, $29.99, $49.99. <br> Price (high to low): $49.99, $29.99, $15.99, $15.99, $9.99, $7.99. <br> The dropdown retains each selected sorting option without reverting to Name (A to Z). |
+| Actual Result | N/A |
+| Execution Status | Not Run |
+| Defect Status | New |
+| Comments | Retesting has not been executed because no fixed application build containing the fix for BUG_002 has been made available for this project. |
+
+
+
+  Retesting and Regression Summary
+
+| Field | Details |
+|---|---|
+| Application | SauceDemo |
+| Test Environment | macOS, Google Chrome |
+| Regression Execution Period | 10/12/2026–11/12/2026 |
+| Total Original Test Cases | 13 |
+| Selected Regression Test Cases | 9 |
+| Regression Test Cases Executed | 9 |
+| Regression Test Cases Passed | 9 |
+| Regression Test Cases Failed | 0 |
+| Regression Test Cases Not Run | 0 |
+| Regression Pass Rate | 100% |
+| Retest Cases Planned | 2 |
+| Retest Cases Executed | 0 |
+| Retest Cases Not Run | 2 |
+| Total Reported Defects | 2 |
+| Open Defects | 2 |
+| Closed Defects | 0 |
+| New Confirmed Defects During Regression | 0 |
+| Testing Limitations | No fixed application build was available. Defect retesting and actual post-fix regression testing could not be performed. Baseline regression practice was conducted using the standard_user account. |
+| Overall Regression Outcome | All nine selected baseline regression test cases passed. The tested functionality behaved as expected using standard_user.BUG_001 and BUG_002 remain open, and their resolution has not been verified. |
+| Recommendations | The development team should investigate and resolve BUG_001 and BUG_002 and provide a fixed application build. Execute RT_001 and RT_002 using problem_user to verify the fixes. Perform impact-based post-fix regression testing, update the defect statuses according to the results, and reassess release readiness. |
