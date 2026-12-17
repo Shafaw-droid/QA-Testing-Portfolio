@@ -1,0 +1,14 @@
+
+
+1. Project Overview
+
+| Field | Details |
+|---|---|
+| Project Name | Manual QA Project 01 — SauceDemo E-Commerce Testing |
+| Application | SauceDemo |
+| Application URL | https://www.saucedemo.com/ |
+| Testing Objective | To verify the functionality of the SauceDemo e-commerce application within the defined testing scope, including login, product browsing and sorting, shopping cart management, and checkout. The project aims to identify, reproduce and document defects, verify baseline functionality and assess application quality based on the testing results. |
+| Testing Type | Manual functional testing, positive testing, negative testing, exploratory testing and baseline regression testing. Defect retest planning was also completed. |
+| Test Environment | macOS, Google Chrome |
+| Test Accounts Used | standard_user and problem_user |
+| Tester | Shafaw Sulley |
