@@ -41,6 +41,100 @@ TC_LOGIN_002 — Login with Invalid Username
 | Defect ID | N/A |
 | Comments | No defects detected during this test execution |
 
+PRODUCT INFORMATION DISPLAY
+
+Linked scenario: TS_PRODUCT_001
+| Field | Details |
+|---|---|
+| Test Case ID | TC_PRODUCT_001 |
+| Execution Date | 04/12/2026 |
+| Test Environment | macOS, Google Chrome |
+| Expected Result | All displayed products have a product name, description and price. |
+| Actual Result | All six products displayed on the Products page had a corresponding name, description and price. No required product information was missing. |
+| Status | Pass |
+| Defect ID | N/A |
+| Comments | No defects detected during test execution. |
+
+
+Linked scenario: TS_PRODUCT_002
+| Field | Details |
+|---|---|
+| Test Case ID | TC_PRODUCT_002 |
+| Execution Date | 04/12/2026 |
+| Test Environment | macOS, Google Chrome |
+| Expected Result | Products are displayed in ascending and descending price order according to the selected sorting option. |
+| Actual Result | All six products were displayed in the correct price order.<br>Ascending: $7.99, $9.99, $15.99, $15.99, $29.99, $49.99.<br>Descending: $49.99, $29.99, $15.99, $15.99, $9.99, $7.99. |
+| Status | Pass |
+| Defect ID | N/A |
+| Comments | No defects detected during test execution. |
+
+
+Linked scenario: TS_PRODUCT_003
+| Field | Details |
+|---|---|
+| Test Case ID | TC_PRODUCT_003 |
+| Execution Date | 04/12/2026 |
+| Test Environment | macOS, Google Chrome |
+| Expected Result | Products are displayed in ascending and descending alphabetical order according to the selected sorting option. |
+| Actual Result | All six products were displayed in the correct alphabetical order.<br>**A-Z:** Sauce Labs Backpack, Sauce Labs Bike Light, Sauce Labs Bolt T-Shirt, Sauce Labs Fleece Jacket, Sauce Labs Onesie, Test.allTheThings\|() T-Shirt (Red).<br>**Z-A:** Test.allTheThings\|() T-Shirt (Red), Sauce Labs Onesie, Sauce Labs Fleece Jacket, Sauce Labs Bolt T-Shirt, Sauce Labs Bike Light, Sauce Labs Backpack. |
+| Status | Pass |
+| Defect ID | N/A |
+| Comments | No defects detected during test execution. |
+
+
+SHOPPING CART
+
+Linked scenario: TS_CART_001
+| Field | Details |
+|---|---|
+| Test Case ID | TC_CART_001 |
+| Execution Date | 04/12/2026 |
+| Test Environment | macOS, Google Chrome |
+| Expected Result | Sauce Labs Backpack appears in the shopping cart, and the cart badge reflects the added item. |
+| Actual Result | Sauce Labs Backpack appeared in the shopping cart with a quantity of 1. The cart badge displayed 1. |
+| Status | Pass |
+| Defect ID | N/A |
+| Comments | No defects detected during test execution. |
+
+Linked scenario: TS_CART_002
+| Field | Details |
+|---|---|
+| Test Case ID | TC_CART_002 |
+| Execution Date | 04/12/2026 |
+| Test Environment | macOS, Google Chrome |
+| Expected Result | Sauce Labs Fleece Jacket is no longer displayed in the cart, and the cart badge updates to reflect the remaining number of items. |
+| Actual Result | Sauce Labs Fleece Jacket was successfully removed from the shopping cart. The cart badge no longer displayed an item count. |
+| Status | Pass |
+| Defect ID | N/A |
+| Comments | No defects detected during test execution. |
+
+
+Linked scenario: TS_CART_003
+| Field | Details |
+|---|---|
+| Test Case ID | TC_CART_003 |
+| Execution Date | 04/12/2026 |
+| Test Environment | macOS, Google Chrome |
+| Expected Result | Sauce Labs Fleece Jacket remains in the cart after navigation, and the cart badge correctly reflects the number of items. |
+| Actual Result | Sauce Labs Fleece Jacket remained in the cart after navigating from the Cart page to the Products page and back. The product also remained in the cart after refreshing both pages. The cart badge value remained unchanged. |
+| Status | Pass |
+| Defect ID | N/A |
+| Comments | Additional page refresh testing was performed. No defects detected during test execution. |
+
+
+ Linked scenario: TS_CART_004
+| Field | Details |
+|---|---|
+| Test Case ID | TC_CART_004 |
+| Execution Date | 04/12/2026 |
+| Test Environment | macOS, Google Chrome |
+| Expected Result | Sauce Labs Fleece Jacket appears in the cart with the same name, description and price shown on the Products page. Its quantity is 1. |
+| Actual Result | Sauce Labs Fleece Jacket was displayed in the shopping cart. Its name, description and price matched those displayed on the Products page. The quantity displayed was 1. |
+| Status | Pass |
+| Defect ID | N/A |
+| Comments | No defects detected during test execution. |
+
+
 CHECKOUT EXECUSION
 Successful Checkout
 Linked scenario: TS_CHECKOUT_001
