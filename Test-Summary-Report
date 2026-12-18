@@ -40,3 +40,24 @@ Out of Scope
 | Cross-browser and cross-device testing | Testing was limited to macOS and Google Chrome. |
 
 
+
+3. Test Execution Summary
+
+| Field | Details |
+|---|---|
+| Test Execution Period | 02/12/2026–07/12/2026 |
+| Total Test Cases Planned | 13 |
+| Total Test Cases Executed | 13 |
+| Passed | 13 |
+| Failed | 0 |
+| Blocked | 0 |
+| Not Run | 0 |
+| Execution Rate | 100% |
+| Pass Rate | 100% |
+| Failure Rate | 0% |
+| Overall Execution Outcome | All 13 planned test cases were executed and passed. The tested functionality behaved as expected within the defined testing scope. These results do not establish that the entire application is defect-free. Two defects were subsequently identified during additional exploratory testing using problem_user. |
+| Documentation Note | The previously identified checkout subtotal discrepancy was resolved and attributed to a documentation error rather than an application defect. The original test execution status remains Pass. |
+
+
+
+
