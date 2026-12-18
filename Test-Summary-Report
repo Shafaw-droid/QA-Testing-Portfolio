@@ -12,3 +12,31 @@
 | Test Environment | macOS, Google Chrome |
 | Test Accounts Used | standard_user and problem_user |
 | Tester | Shafaw Sulley |
+
+
+
+2. Testing Scope
+
+In Scope
+
+| Feature | Functionality Tested |
+|---|---|
+| Login | Successful login using valid credentials and unsuccessful login using invalid usernames or passwords, including error message verification. |
+| Product Browsing | Verification of product names, descriptions and prices. Additional exploratory testing of product image accuracy using problem_user. |
+| Product Sorting | Verification of alphabetical sorting (A–Z and Z–A) and price sorting (low to high and high to low), including additional exploratory testing using problem_user. |
+| Shopping Cart | Adding and removing products, verifying cart badge counts, individual product quantities, cart persistence during navigation and consistency of product information. |
+| Checkout | Successful checkout, mandatory customer information validation, subtotal and total calculation verification, tax amount verification, order confirmation, cart clearance after checkout and checkout cancellation with cart preservation. |
+
+Out of Scope
+
+| Feature or Testing Type | Reason for Exclusion |
+|---|---|
+| Multiple quantities of the same product | The application does not provide quantity adjustment controls. |
+| Product category filtering | The application does not provide category filtering functionality. |
+| Automation testing | The project focuses on manual QA testing. |
+| Performance and load testing | Outside the defined functional testing scope. |
+| Security and penetration testing | Outside the defined project scope. |
+| Accessibility testing | No dedicated accessibility assessment was performed. |
+| Cross-browser and cross-device testing | Testing was limited to macOS and Google Chrome. |
+
+
